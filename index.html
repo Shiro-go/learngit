@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git & GitHub Learning Roadmap</title>
+  <meta name="description" content="A structured Git and GitHub learning roadmap with glassmorphism UI, section pages, and detailed markdown lessons." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+  <div class="page-glow glow-three"></div>
+
+  <header class="site-header glass-panel">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">◆</span>
+        <span>Git / GitHub Roadmap</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#path">Learning Path</a>
+        <a href="#concepts">Concepts</a>
+        <a href="#design">Design System</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-block" id="overview">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Structured Documentation Project</p>
+          <h1>Learn Git and GitHub with a progressive, reusable roadmap.</h1>
+          <p class="hero-text">
+            This project turns the Git and GitHub roadmap into a clean documentation-style learning system: section pages, lesson notes,
+            linked concepts, and a visual language built on glassmorphism, neon glow, gradients, and restrained motion.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#path">Start the roadmap</a>
+            <a class="button button-secondary" href="README.md">Open README</a>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card glass-card">
+              <span class="stat-value">4</span>
+              <span class="stat-label">Section pages</span>
+            </article>
+            <article class="stat-card glass-card">
+              <span class="stat-value">16</span>
+              <span class="stat-label">Concept lessons</span>
+            </article>
+            <article class="stat-card glass-card">
+              <span class="stat-value">1</span>
+              <span class="stat-label">Reusable UI system</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel glass-card reveal delay-1">
+          <h2>Roadmap sequence</h2>
+          <ol class="roadmap-steps">
+            <li>Foundations and mental models</li>
+            <li>Daily local Git workflow</li>
+            <li>Branching and collaboration</li>
+            <li>Remotes, GitHub, and recovery</li>
+          </ol>
+
+          <div class="code-mini-block">
+            <span class="code-title">First commands</span>
+            <pre><code>git init
+.gitignore
+git add .
+git commit -m "Initial commit"</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block" id="path">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Progressive Learning Sections</p>
+          <h2>Move from core mental models to real collaboration.</h2>
+          <p>
+            The roadmap on roadmap.sh highlights fundamentals such as version control, repositories, commits, branching, remotes,
+            and GitHub collaboration. This project reorganizes that learning path into section-based lessons that are easier to read,
+            extend, and reuse for other subjects. citeturn616674search0
+          </p>
+        </div>
+
+        <div class="section-grid">
+          <a class="topic-card glass-card reveal" href="sections/01-foundations.html">
+            <span class="card-index">01</span>
+            <h3>Foundations</h3>
+            <p>Version control, Git vs GitHub, setup, configuration, repositories, and the meaning of snapshots.</p>
+            <span class="card-link">Open section →</span>
+          </a>
+
+          <a class="topic-card glass-card reveal delay-1" href="sections/02-local-workflow.html">
+            <span class="card-index">02</span>
+            <h3>Local Workflow</h3>
+            <p>Staging, commits, history, diff, ignore rules, clean-up, and understanding local project state.</p>
+            <span class="card-link">Open section →</span>
+          </a>
+
+          <a class="topic-card glass-card reveal delay-2" href="sections/03-branching-collaboration.html">
+            <span class="card-index">03</span>
+            <h3>Branching & Collaboration</h3>
+            <p>Branches, HEAD, merges, rebases, stash workflows, review habits, and pull requests.</p>
+            <span class="card-link">Open section →</span>
+          </a>
+
+          <a class="topic-card glass-card reveal delay-3" href="sections/04-remotes-advanced.html">
+            <span class="card-index">04</span>
+            <h3>Remotes & Advanced Use</h3>
+            <p>Remotes, origin, fetch/pull/push, tags, releases, rewriting history, and recovery strategies.</p>
+            <span class="card-link">Open section →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="concepts">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Concept Map</p>
+          <h2>Each concept has its own folder and lesson note.</h2>
+        </div>
+
+        <div class="concepts-grid">
+          <article class="concept-column glass-card reveal">
+            <h3>Start here</h3>
+            <ul>
+              <li><a href="notes/01-version-control/notes.md">Version Control</a></li>
+              <li><a href="notes/02-git-vs-github/notes.md">Git vs GitHub</a></li>
+              <li><a href="notes/03-installing-git/notes.md">Installing Git</a></li>
+              <li><a href="notes/04-configuring-git/notes.md">Configuring Git</a></li>
+            </ul>
+          </article>
+
+          <article class="concept-column glass-card reveal delay-1">
+            <h3>Local practice</h3>
+            <ul>
+              <li><a href="notes/05-repositories-and-init/notes.md">Repositories and git init</a></li>
+              <li><a href="notes/06-staging-and-commits/notes.md">Staging and Commits</a></li>
+              <li><a href="notes/07-history-and-diff/notes.md">History and Diff</a></li>
+              <li><a href="notes/08-ignore-and-clean/notes.md">Ignore and Clean</a></li>
+            </ul>
+          </article>
+
+          <article class="concept-column glass-card reveal delay-2">
+            <h3>Team workflow</h3>
+            <ul>
+              <li><a href="notes/09-branches-and-head/notes.md">Branches and HEAD</a></li>
+              <li><a href="notes/10-merge-and-rebase/notes.md">Merge and Rebase</a></li>
+              <li><a href="notes/11-stash-and-restore/notes.md">Stash and Restore</a></li>
+              <li><a href="notes/14-github-pull-requests/notes.md">GitHub Pull Requests</a></li>
+            </ul>
+          </article>
+
+          <article class="concept-column glass-card reveal delay-3">
+            <h3>Remote and advanced</h3>
+            <ul>
+              <li><a href="notes/12-remotes-and-origin/notes.md">Remotes and Origin</a></li>
+              <li><a href="notes/13-push-pull-fetch/notes.md">Push, Pull, Fetch</a></li>
+              <li><a href="notes/15-tags-and-releases/notes.md">Tags and Releases</a></li>
+              <li><a href="notes/16-rewriting-history-and-recovery/notes.md">Rewriting and Recovery</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="design">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Glass + Glow Design System</p>
+          <h2>The UI is built from transparency, blur, depth, and controlled neon light.</h2>
+        </div>
+
+        <div class="design-grid">
+          <article class="glass-card reveal">
+            <h3>Color logic</h3>
+            <p><strong>HEX</strong> values define solid base colors such as <code>#63d6ff</code>, <code>#18c8ff</code>, <code>#e8f7ff</code>, and <code>#06111f</code>.</p>
+            <p><strong>RGBA</strong> values add transparency for glass panels, layered glow, borders, and shadows.</p>
+          </article>
+
+          <article class="glass-card reveal delay-1">
+            <h3>Glassmorphism</h3>
+            <p>Semi-transparent surfaces, backdrop blur, soft border light, and subtle shadow depth create the illusion of stacked glass.</p>
+          </article>
+
+          <article class="glass-card reveal delay-2">
+            <h3>Animation rules</h3>
+            <p>Elements fade and slide upward into place, then react on hover with a slight lift and stronger cyan glow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner glass-panel">
+      <p>Built as a reusable roadmap project for Git and GitHub learning.</p>
+      <a href="#overview">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
